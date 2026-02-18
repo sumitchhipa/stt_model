@@ -1,0 +1,8 @@
+
+requirements install 
+
+dowmnload_model.py 
+
+model/vosk-model-small-en-us-0.15 ---> zip folder --> unzip ---> directory save 
+
+
